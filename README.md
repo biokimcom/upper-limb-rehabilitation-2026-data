@@ -1,2 +1,2 @@
 # upper-limb-rehabilitation-2026-data
-There are four CSV files combined across all subjects: training (circular task), training (linear task), testing (circular task), and testing (linear task). 
+There are four CSV files combined across all subjects: training (circular task), training (linear task), testing (circular task), and testing (linear task). The data were resampled at 30 Hz. The first six columns represent rescaled six-coordinate values; the seventh column indicates the dynamic deviation over the given sequential input; the eighth column represents the mean deviation for each trial; the ninth column contains the binary target label (1: ideal, 0: perturbed); and the final column identifies the subject trial number.
